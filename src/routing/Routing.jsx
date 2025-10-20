@@ -6,6 +6,7 @@ import RecruiterRegisteration from "../recruiter/RecruiterRegisteration";
 import CandidateLogin from "./../candidate/pages/CandidateLoginPage";
 import PageNotFound from "../candidate/components/PageNotFound";
 import CandidatesPrivateRoute from "../auth/CandidatesPrivateRoute";
+import CandidateRegistration from "../candidate/components/CandidateRegistration";
 
 const HireXpertRoutes = createBrowserRouter([
   {
@@ -28,6 +29,10 @@ const HireXpertRoutes = createBrowserRouter([
             <FindDreamJob />
           </CandidatesPrivateRoute>
         ),
+      },
+      {
+        path: "/candidates/register",
+        element: <CandidateRegistration />,
       },
       {
         path: "/recruiters/register",

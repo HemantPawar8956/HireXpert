@@ -217,7 +217,7 @@ const CandidateLogin = () => {
             sx={{ mt: 2, fontSize: "0.8rem" }} // decreased
           >
             Don’t have an account?{" "}
-            <NavLink to="candidates/register">Register here</NavLink>
+            <NavLink to="/candidates/register">Register here</NavLink>
           </Typography>
         </Box>
       </Container>

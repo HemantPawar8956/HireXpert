@@ -8,12 +8,14 @@ import HireXpertLoader from "./utilities/HireXpertLoader";
 import { useEffect } from "react";
 import { logout, setUserPreferences } from "./redux/slices/userSlice";
 
-
 const Layout = () => {
   const dispatch = useDispatch();
   const userSlice = useSelector((state) => state.userSlice);
+  console.log(userSlice);
   useEffect(() => {
     const cookieData = Cookies.get("userPreferences");
+    console.log("document.cookie", document.cookie);
+    console.log("cookieData", cookieData);
     if (cookieData) {
       try {
         const user = JSON.parse(cookieData);
@@ -30,7 +32,6 @@ const Layout = () => {
 
   return (
     <section className="layout">
-
       {userSlice?.isLoading && <HireXpertLoader />}
 
       <LoginModal open={userSlice.isLoginModelOpen} />
