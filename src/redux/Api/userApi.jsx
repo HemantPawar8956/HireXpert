@@ -11,7 +11,8 @@ export const loginUser = createAsyncThunk(
         {
           email,
           password,
-        }
+        },
+        { withCredentials: true }
       );
       return response.data;
     } catch (error) {
@@ -30,6 +31,7 @@ export const gooleLoginUser = createAsyncThunk(
         { token }, // send the ID token to backend
         { withCredentials: true }
       );
+      console.log(response);
       return response.data;
     } catch (error) {
       return rejectWithValue(
